@@ -1,0 +1,8 @@
+title: "Behind The Bits"
+description: "Weekly blog posts about game development"
+url: "https://behindthebits.github.io"
+baseurl: ""
+theme: minima
+
+markdown: kramdown
+permalink: /:categories/:year/:month/:day/:title/
